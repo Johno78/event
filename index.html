@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Event Cup, Mojito Green Design 1 Pint to Brim x120 | Gellings Isle of Man</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#1a2340;
+    --navy-light:#2b3760;
+    --teal:#54b2ac;
+    --teal-dark:#3d8f8a;
+    --brass:#c9a35c;
+    --cream:#faf9f6;
+    --ink:#2b2b2b;
+    --grey:#6b7280;
+    --border:#e8e6df;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    font-family:'Inter',sans-serif;
+    color:var(--ink);
+    background:#fff;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{font-family:'Fraunces',serif;font-weight:600;color:var(--navy);}
+  a{text-decoration:none;color:inherit;}
+  img{max-width:100%;display:block;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px;}
+
+  /* Delivery ribbon */
+  .ribbon{background:var(--navy);color:#fff;font-size:13px;letter-spacing:.03em;}
+  .ribbon .wrap{display:flex;justify-content:center;gap:36px;padding:9px 24px;flex-wrap:wrap;}
+  .ribbon span{opacity:.92;}
+  .ribbon span::before{content:"";display:inline-block;width:6px;height:6px;background:var(--brass);border-radius:50%;margin-right:8px;vertical-align:middle;}
+
+  /* Header */
+  header{border-bottom:1px solid var(--border);}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;max-width:1180px;margin:0 auto;}
+  .brand{font-family:'Fraunces',serif;font-weight:700;font-size:22px;color:var(--navy);}
+  .brand span{color:var(--teal);}
+  .nav-links{display:flex;gap:28px;font-size:14px;font-weight:500;color:var(--navy);}
+  .nav-links a:hover{color:var(--teal-dark);}
+  .call-btn{background:var(--teal);color:#fff;padding:9px 18px;border-radius:3px;font-size:13px;font-weight:600;letter-spacing:.02em;}
+  @media (max-width:760px){ .nav-links{display:none;} }
+
+  /* Breadcrumb */
+  .crumb{font-size:12.5px;color:var(--grey);padding:14px 24px 0;max-width:1180px;margin:0 auto;}
+  .crumb a{color:var(--grey);}
+  .crumb a:hover{color:var(--teal-dark);}
+
+  /* Hero */
+  .hero{padding:36px 24px 64px;max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;}
+  @media (max-width:900px){ .hero{grid-template-columns:1fr;gap:32px;padding-top:20px;} }
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--teal-dark);margin-bottom:16px;}
+  .eyebrow::before{content:"";width:22px;height:2px;background:var(--brass);}
+  .hero h1{font-size:40px;line-height:1.12;margin-bottom:18px;}
+  .hero-lede{font-size:16.5px;color:var(--grey);line-height:1.65;max-width:46ch;margin-bottom:28px;}
+  .price-block{display:flex;align-items:baseline;gap:14px;margin-bottom:26px;}
+  .price-block .price{font-family:'Fraunces',serif;font-size:32px;font-weight:600;color:var(--navy);}
+  .price-block .vat{font-size:13px;color:var(--grey);}
+  .cta-row{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:20px;}
+  .btn-primary{background:var(--navy);color:#fff;padding:14px 28px;border-radius:3px;font-weight:600;font-size:14.5px;display:inline-block;}
+  .btn-primary:hover{background:var(--navy-light);}
+  .btn-secondary{border:1.5px solid var(--navy);color:var(--navy);padding:13px 26px;border-radius:3px;font-weight:600;font-size:14.5px;display:inline-block;}
+  .btn-secondary:hover{border-color:var(--teal-dark);color:var(--teal-dark);}
+  .stock{font-size:13.5px;color:var(--teal-dark);font-weight:600;}
+  .stock::before{content:"● ";}
+  .meta-list{list-style:none;margin-top:26px;border-top:1px solid var(--border);padding-top:18px;font-size:13.5px;color:var(--grey);}
+  .meta-list li{display:flex;justify-content:space-between;padding:6px 0;max-width:340px;}
+  .meta-list li span:last-child{color:var(--ink);font-weight:500;}
+
+  .hero-media{position:relative;}
+  .hero-media img{border-radius:4px;border:1px solid var(--border);}
+  .hero-media .tag{position:absolute;top:16px;left:16px;background:var(--brass);color:#fff;font-size:12px;font-weight:700;letter-spacing:.04em;padding:6px 12px;border-radius:2px;text-transform:uppercase;}
+
+  /* Feature grid */
+  .features{background:var(--cream);padding:64px 24px;}
+  .features .wrap{max-width:1180px;}
+  .section-head{max-width:640px;margin-bottom:44px;}
+  .section-head .eyebrow{margin-bottom:12px;}
+  .section-head h2{font-size:28px;}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;}
+  @media (max-width:820px){ .grid{grid-template-columns:1fr;} }
+  .card{background:#fff;border:1px solid var(--border);border-radius:4px;padding:28px;}
+  .card .num{font-family:'Fraunces',serif;font-size:13px;color:var(--brass);font-weight:600;letter-spacing:.05em;margin-bottom:14px;}
+  .card h3{font-size:18px;margin-bottom:10px;}
+  .card p{font-size:14.5px;color:var(--grey);line-height:1.6;}
+
+  /* Gallery / detail split */
+  .detail{padding:70px 24px;max-width:1180px;margin:0 auto;display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center;}
+  @media (max-width:900px){ .detail{grid-template-columns:1fr;} }
+  .detail img{border-radius:4px;border:1px solid var(--border);}
+  .detail h2{font-size:26px;margin-bottom:18px;}
+  .detail p{font-size:15px;color:var(--grey);line-height:1.7;margin-bottom:16px;}
+  .spec-strip{display:flex;gap:22px;flex-wrap:wrap;margin-top:24px;padding-top:22px;border-top:1px solid var(--border);}
+  .spec-strip div{font-size:13px;}
+  .spec-strip strong{display:block;color:var(--navy);font-family:'Fraunces',serif;font-size:16px;margin-bottom:2px;}
+  .spec-strip span{color:var(--grey);}
+
+  /* Trust bar */
+  .trust{background:var(--navy);color:#fff;padding:46px 24px;}
+  .trust .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;text-align:center;}
+  .trust .item{flex:1;min-width:180px;}
+  .trust .item strong{display:block;font-family:'Fraunces',serif;font-size:22px;color:var(--teal);margin-bottom:6px;}
+  .trust .item span{font-size:13px;color:#c7cbdc;}
+
+  /* CTA band */
+  .cta-band{padding:64px 24px;text-align:center;background:linear-gradient(180deg,#fff 0%,var(--cream) 100%);}
+  .cta-band h2{font-size:26px;margin-bottom:12px;}
+  .cta-band p{font-size:15px;color:var(--grey);max-width:52ch;margin:0 auto 26px;}
+
+  /* Footer */
+  footer{background:var(--navy);color:#c7cbdc;padding:48px 24px 24px;font-size:13.5px;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px;max-width:1180px;margin:0 auto;padding-bottom:32px;}
+  @media (max-width:760px){ .foot-grid{grid-template-columns:1fr;} }
+  footer h4{color:#fff;font-family:'Fraunces',serif;font-size:15px;margin-bottom:14px;font-weight:600;}
+  footer p, footer li{color:#a9aec6;line-height:1.8;}
+  footer ul{list-style:none;}
+  footer a:hover{color:var(--teal);}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);max-width:1180px;margin:0 auto;padding-top:20px;font-size:12.5px;color:#8890ab;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;}
+</style>
+</head>
+<body>
+
+<div class="ribbon">
+  <div class="wrap">
+    <span>Free Delivery</span>
+    <span>Enquire about Same Day Delivery</span>
+    <span>Same Day Collection</span>
+  </div>
+</div>
+
+<header>
+  <div class="nav">
+    <div class="brand">Gellings<span>.</span></div>
+    <nav class="nav-links">
+      <a href="https://www.gellings.im/">Home</a>
+      <a href="https://www.gellings.im/prod_cat/C_bars-pubs--restaurants-_543.asp">Bars, Pubs &amp; Restaurants</a>
+      <a href="https://www.gellings.im/prod_cat/C_glassware_308.asp">Glassware</a>
+      <a href="https://www.gellings.im/page_493071.asp">Contact</a>
+    </nav>
+    <a class="call-btn" href="tel:01624671200">Call 01624 671200</a>
+  </div>
+</header>
+
+<div class="crumb">
+  <a href="https://www.gellings.im/prod_cat/C_bars-pubs--restaurants-_543.asp">Bars, Pubs &amp; Restaurants</a> /
+  <a href="https://www.gellings.im/prod_cat/C_glassware_308.asp">Glassware</a> /
+  <a href="https://www.gellings.im/prod_cat/C_plastic-glasses_168.asp">Plastic Glasses</a> /
+  Event Cup, Mojito Green
+</div>
+
+<section class="hero">
+  <div>
+    <div class="eyebrow">Event &amp; Festival Glassware</div>
+    <h1>Event Cup, Mojito&nbsp;Green Design</h1>
+    <p class="hero-lede">A reusable, fully recyclable 1-pint event cup built for festivals, sporting venues and outdoor bars — dishwasher safe for up to 400 wash cycles, and free from PFAS and BPA.</p>
+
+    <div class="price-block">
+      <span class="price">£69.30</span>
+      <span class="vat">ex VAT &nbsp;·&nbsp; pack of 120</span>
+    </div>
+
+    <div class="cta-row">
+      <a class="btn-primary" href="https://www.gellings.im/prod_cat/P_event-cup-mojito-green-design-1-pint-to-brim-x120_1893.asp">Add to Basket</a>
+      <a class="btn-secondary" href="https://www.gellings.im/page_551285.asp">Open a Trade Account</a>
+    </div>
+    <p class="stock">In Stock — ready for same-day collection</p>
+
+    <ul class="meta-list">
+      <li><span>Product Code</span><span>PLFE616CMO</span></li>
+      <li><span>Capacity</span><span>1 pint brimful, ½ pint fill line</span></li>
+      <li><span>Material</span><span>100% recyclable polypropylene</span></li>
+      <li><span>Pack Size</span><span>120 cups</span></li>
+    </ul>
+  </div>
+
+  <div class="hero-media">
+    <span class="tag">CE Marked</span>
+    <img src="https://www.gellings.im/prod_cat/images/je967_npi25__________wi640he480moletterboxbgwhite.png" alt="Event Cup, Mojito Green Design, 1 pint to brim, pack of 120">
+  </div>
+</section>
+
+<section class="features">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Why Operators Choose It</div>
+      <h2>Built for the bar, kind to what's after it</h2>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <div class="num">01</div>
+        <h3>Reusable, not single-use</h3>
+        <p>Dishwasher safe for up to 400 cycles, so it stands up to a full festival weekend of service rather than one pour and a bin.</p>
+      </div>
+      <div class="card">
+        <div class="num">02</div>
+        <h3>Fully recyclable</h3>
+        <p>100% polypropylene, PFAS and BPA-free, and fully recyclable at end of life — no coatings or additives to strip out first.</p>
+      </div>
+      <div class="card">
+        <div class="num">03</div>
+        <h3>Designed for service</h3>
+        <p>Nucleated base keeps carbonation and presentation sharp, and a stackable profile makes storage and transport straightforward.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="detail">
+  <img src="https://www.gellings.im/prod_cat/images/Event_Flyer_New-2__________wi640he480moletterboxbgwhite.png" alt="Event Cup Mojito Green Design flyer">
+  <div>
+    <h2>Made for high-footfall service</h2>
+    <p>The eGreen Event Cup is a practical, sustainable choice for festivals, sporting venues, food markets and outdoor events, where volume and durability matter as much as presentation.</p>
+    <p>Each cup is CE marked with a clear ½-pint fill line alongside the 1-pint brimful capacity, so it suits a wide range of drinks without extra measuring gear behind the bar.</p>
+    <div class="spec-strip">
+      <div><strong>UK</strong><span>Manufactured</span></div>
+      <div><strong>400</strong><span>Wash cycles rated</span></div>
+      <div><strong>120</strong><span>Cups per pack</span></div>
+      <div><strong>0%</strong><span>PFAS &amp; BPA</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="trust">
+  <div class="wrap">
+    <div class="item"><strong>Est. 1965</strong><span>Isle of Man's trusted hygiene &amp; hospitality supplier</span></div>
+    <div class="item"><strong>Free Delivery</strong><span>Across the Isle of Man</span></div>
+    <div class="item"><strong>Trade Accounts</strong><span>Set up in minutes</span></div>
+    <div class="item"><strong>01624 671200</strong><span>Speak to the team directly</span></div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <h2>Stocking up for an event?</h2>
+  <p>Order online or give us a call — we hold this in stock and can arrange same-day collection or delivery across the Island.</p>
+  <a class="btn-primary" href="https://www.gellings.im/prod_cat/P_event-cup-mojito-green-design-1-pint-to-brim-x120_1893.asp">Order Event Cups Now</a>
+</section>
+
+<footer>
+  <div class="foot-grid">
+    <div>
+      <h4>Gellings</h4>
+      <p>Unit 4 Kirby Farm Industrial Estate,<br>Vicarage Road, Braddan,<br>Isle of Man, IM4 4LA</p>
+      <p style="margin-top:10px;">Call 01624 671200<br>info@gellings.im</p>
+    </div>
+    <div>
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="https://www.gellings.im/prod_cat/C_bars-pubs--restaurants-_543.asp">Bars, Pubs &amp; Restaurants</a></li>
+        <li><a href="https://www.gellings.im/prod_cat/C_glassware_308.asp">Glassware</a></li>
+        <li><a href="https://www.gellings.im/prod_cat/C_plastic-glasses_168.asp">Plastic Glasses</a></li>
+        <li><a href="https://www.gellings.im/offers.asp">Offers</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Company</h4>
+      <ul>
+        <li><a href="https://www.gellings.im/page_493027.asp">About</a></li>
+        <li><a href="https://www.gellings.im/page_551285.asp">Trade Account</a></li>
+        <li><a href="https://www.gellings.im/page_493071.asp">Contact</a></li>
+        <li><a href="https://www.gellings.im/page_505506.asp">Privacy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© Copyright Gellings</span>
+    <span>Website by 3 Legs Ltd</span>
+  </div>
+</footer>
+
+</body>
+</html>
